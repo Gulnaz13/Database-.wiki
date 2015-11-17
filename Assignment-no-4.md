@@ -60,7 +60,15 @@ o	LOCK TABLE - control concurrency
 
 **Q NO 3: What are the CHAR and VARCHAR in MYSQL?**
 
-	CHAR and VARCHAR are almost same but both are different at the stage of storing and retriving the data from the database.
+	CHAR and VARCHAR are almost same but both are different at
+ 
+the stage of storing and retriving the data from the database.
 
-	For both the datatypes we have to pass the length specifier, it indicates that how much data that fields can hold. For example char(30) and varchar(30) this means fields with these datatypes can hold upto 30 characters.
+	For both the datatypes we have to pass the length specifier,
+
+ it indicates that how much data that fields can hold.
+
+ For example char(30) and varchar(30) this means fields with these
+
+ datatypes can hold upto 30 characters.
 
